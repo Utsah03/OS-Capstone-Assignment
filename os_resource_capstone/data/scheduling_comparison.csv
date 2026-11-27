@@ -1,0 +1,5 @@
+algorithm,turnaround,waiting,response
+FCFS,10.2,5.8,5.8
+SJF,9.6,5.2,5.2
+PRIORITY,12.6,8.2,8.2
+RR,13.8,9.4,3.6

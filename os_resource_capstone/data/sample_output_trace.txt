@@ -1,0 +1,24 @@
+OS RESOURCE MANAGER SIMULATOR — SAMPLE OUTPUT TRACE
+========================================================
+[FCFS] Timeline: P1[0-5] | P2[5-8] | P3[8-9]
+Avg waiting=3.33; turnaround=6.33; response=3.33
+[SJF] Timeline: P1[0-5] | P3[5-6] | P2[6-9]
+Avg waiting=2.67; turnaround=5.67; response=2.67
+[PRIORITY] Timeline: P1[0-5] | P2[5-8] | P3[8-9]
+Avg waiting=3.33; turnaround=6.33; response=3.33
+[RR] Timeline: P1[0-2] | P2[2-4] | P3[4-5] | P1[5-7] | P2[7-8] | P1[8-9]
+Avg waiting=3.33; turnaround=6.33; response=1.00
+
+[MEMORY FIT]
+FIRST: allocated 2/4; free=776; largest hole=300
+BEST: allocated 3/4; free=359; largest hole=100
+WORST: allocated 2/4; free=776; largest hole=288
+
+[BANKER]
+SAFE; sequence: P1 -> P3 -> P4 -> P0 -> P2
+
+[DISK]
+FCFS: movement=640; order=[98, 183, 37, 122, 14, 124, 65, 67]
+SSTF: movement=236; order=[65, 67, 37, 14, 98, 122, 124, 183]
+SCAN: movement=331; order=[65, 67, 98, 122, 124, 183, 199, 37, 14]
+LOOK: movement=299; order=[65, 67, 98, 122, 124, 183, 37, 14]

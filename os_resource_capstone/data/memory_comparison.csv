@@ -1,0 +1,4 @@
+algorithm,total_free,largest_free,allocated
+FIRST,564,200,5
+BEST,438,174,5
+WORST,614,205,5

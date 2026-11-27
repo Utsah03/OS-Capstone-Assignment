@@ -1,0 +1,25 @@
+OS RESOURCE MANAGER SIMULATOR — ANALYSIS REPORT
+
+Dataset: fixed sample dataset embedded in modules/analysis.py.
+CPU: FCFS, SJF, Priority and Round Robin are compared using average waiting, turnaround and response time.
+Memory: First Fit, Best Fit and Worst Fit are compared by successful allocations, remaining free memory and largest free block.
+Disk: FCFS, SSTF, SCAN and LOOK are compared by total and average head movement.
+Interpretation: No single algorithm is best for every workload. CPU results depend on burst/arrival/priority; memory fit depends on request/block order; disk movement depends on request geometry and direction.
+CSV files are saved in data/ for reproducible inspection.
+
+CPU results:
+{'algorithm': 'FCFS', 'turnaround': 10.2, 'waiting': 5.8, 'response': 5.8}
+{'algorithm': 'SJF', 'turnaround': 9.6, 'waiting': 5.2, 'response': 5.2}
+{'algorithm': 'PRIORITY', 'turnaround': 12.6, 'waiting': 8.2, 'response': 8.2}
+{'algorithm': 'RR', 'turnaround': 13.8, 'waiting': 9.4, 'response': 3.6}
+
+Memory results:
+{'algorithm': 'FIRST', 'total_free': 564, 'largest_free': 200, 'allocated': 5}
+{'algorithm': 'BEST', 'total_free': 438, 'largest_free': 174, 'allocated': 5}
+{'algorithm': 'WORST', 'total_free': 614, 'largest_free': 205, 'allocated': 5}
+
+Disk results:
+{'algorithm': 'FCFS', 'movement': 640, 'average': 80.0}
+{'algorithm': 'SSTF', 'movement': 236, 'average': 29.5}
+{'algorithm': 'SCAN', 'movement': 331, 'average': 41.375}
+{'algorithm': 'LOOK', 'movement': 299, 'average': 37.375}

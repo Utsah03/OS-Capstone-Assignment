@@ -1,0 +1,17 @@
+test_safe_state (test_deadlock.DeadlockTests.test_safe_state) ... ok
+test_unsafe_state (test_deadlock.DeadlockTests.test_unsafe_state) ... ok
+test_fcfs_movement (test_disk.DiskTests.test_fcfs_movement) ... ok
+test_invalid_request (test_disk.DiskTests.test_invalid_request) ... ok
+test_sstf (test_disk.DiskTests.test_sstf) ... ok
+test_first_fit (test_memory.MemoryTests.test_first_fit) ... ok
+test_fit_strategy (test_memory.MemoryTests.test_fit_strategy) ... ok
+test_unallocated (test_memory.MemoryTests.test_unallocated) ... ok
+test_fcfs_waiting (test_scheduler.SchedulerTests.test_fcfs_waiting) ... ok
+test_invalid_burst (test_scheduler.SchedulerTests.test_invalid_burst) ... ok
+test_round_robin_finishes (test_scheduler.SchedulerTests.test_round_robin_finishes) ... ok
+test_sjf_order (test_scheduler.SchedulerTests.test_sjf_order) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
